@@ -1,3 +1,3 @@
-# Homework 6
+# Project
 
 TODO
