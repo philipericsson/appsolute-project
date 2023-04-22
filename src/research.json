@@ -1,0 +1,33 @@
+{
+    "computational-social-science": {
+      "title": "Computational social science",
+      "description":"aaaaaaaaaaa",
+      "img": "weather-sunny.jpg"
+    },
+    "data-science": {
+        "title": "Data Science",
+        "description":"aaaaaaaaaaa",
+        "img": "weather-sunny.jpg"
+      },
+      "critical-data-studies": {
+        "title": "Critical Data Studies",
+        "description":"aaaaaaaaaaa",
+        "img": "weather-sunny.jpg"
+      },
+      "economics-and-information": {
+        "title": "Economics and Information",
+        "description":"bbbbbbbbbbbb",
+        "img": "weather-sunny.jpg"
+      },
+      "education-technology": {
+        "title": "Education Technology",
+        "description":"aaaaaaaaaaa",
+        "img": "weather-sunny.jpg"
+      },
+      "ethics-law-and-policy": {
+        "title": "Ethics, Law and Policy",
+        "description":"bbbbbbvcccccc",
+        "img": "weather-sunny.jpg"
+      }
+
+}
