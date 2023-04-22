@@ -13,7 +13,7 @@ import { RouterLink, RouterView } from 'vue-router'
         in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.
       </div>
     </b-sidebar>
-        <RouterLink to="/">Home</RouterLink>
+        <RouterLink to="/">Schedule</RouterLink>
         <RouterLink to="/resources">Resources</RouterLink>
         <RouterLink to="/announcements">Announcements</RouterLink>
         <RouterLink to="/reimbursement">Reimbursement</RouterLink>
