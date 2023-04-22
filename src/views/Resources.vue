@@ -4,6 +4,16 @@ import InfoCard from '@/components/InfoCard.vue'
 
 <template>
 
+<b-row align-h="center">
+  <b-col class="col-sm-6 col-8">
+    <input class="form-control form-control-lg form-control-borderless" type="search" placeholder="Search topics or keywords">
+  </b-col>
+  <b-col class="col-sm-2 col-4">
+    <button class="btn btn-lg btn-success w-100" type="submit">Search</button>
+  </b-col>
+</b-row>
+
+
 <b-card no-body>
     <b-tabs card>
       <b-tab title="Research" active>
