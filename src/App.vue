@@ -15,6 +15,8 @@ import { RouterLink, RouterView } from 'vue-router'
     </b-sidebar>
         <RouterLink to="/">Home</RouterLink>
         <RouterLink to="/resources">Resources</RouterLink>
+        <RouterLink to="/announcements">Announcements</RouterLink>
+        <RouterLink to="/reimbursement">Reimbursement</RouterLink>
   </header>
 
   <RouterView />
