@@ -32,13 +32,3 @@ import InfoCard from '@/components/InfoCard.vue'
   </b-card>
 
 </template>
-<!-- <script>
-  import Tab from './Tab.vue'
-  import Tabs from './Tabs.vue'
-  export default {
-    components: {
-      Tab,
-      Tabs
-    }
-  }
-</script> -->
