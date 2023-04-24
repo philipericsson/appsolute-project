@@ -1,6 +1,6 @@
 <script setup>
 defineProps({
-    research: {
+    item: {
         type:Object
     }
 //   title: {
@@ -34,18 +34,18 @@ export default {
   <b-card no-body class="overflow-hidden" style="max-width: 540px;" >
     <b-row no-gutters>
       <b-col cols="4">
-        <b-card-img :src="research.img" alt="Image" class="rounded-0"></b-card-img>
+        <b-card-img :src="item.img" alt="Image" class="rounded-0"></b-card-img>
       </b-col>
       <b-col cols="8">
         <b-card-body>
           <b-card-title style="font-size: 16px; color:#006699" >
-            {{ research.title }}
+            {{ item.title }}
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
               <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
             </svg>
           </b-card-title>
-          <b-card-text style="font-size: 12px">{{ research.description }}</b-card-text>
-          <a :href="research.link" class="stretched-link" target="_blank"></a>
+          <b-card-text style="font-size: 12px">{{ item.description }}</b-card-text>
+          <a :href="item.link" class="stretched-link" target="_blank"></a>
         </b-card-body>
 
       </b-col>
