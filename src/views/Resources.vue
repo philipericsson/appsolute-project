@@ -20,13 +20,19 @@ import InfoCard from '@/components/InfoCard.vue'
         <!-- <b-card-text>Tab contents 1</b-card-text> -->
         <b-row>
           <!-- {{ this.research[key].title}} -->
-          <b-col class="col-sm-4 col-6" v-for="(research, key) in this.research">
+          <b-col class="col-sm-6 col-md-4 col-12" v-for="(research, key) in this.research">
             <InfoCard :research="this.research[key]" />
           </b-col>
         </b-row>
       </b-tab>
       <b-tab title="People">
-        <b-card-text>Tab contents 2</b-card-text>
+        <!-- <b-card-text>Tab contents 2</b-card-text> -->
+        <b-row>
+          <!-- {{ this.research[key].title}} -->
+          <b-col class="col-sm-6 col-12" v-for="(people, key) in this.people">
+            <InfoCard :research="this.people[key]" />
+          </b-col>
+        </b-row>
       </b-tab>
     </b-tabs>
   </b-card>

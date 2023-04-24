@@ -14,7 +14,9 @@ app.use(router)
 app.use(BootstrapVueNext)
 
 import research from './research.json'
+import people from './people.json'
 app.config.globalProperties.research = research;
+app.config.globalProperties.people = people;
 
 app.config.globalProperties.baseDir = import.meta.env.BASE_URL;
 
