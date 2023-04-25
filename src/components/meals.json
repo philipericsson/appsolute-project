@@ -1,0 +1,20 @@
+{
+    "Day-1": {
+        "day": "Sunday, March 12, 2023",
+        "lunch": "lunch",
+        "dinner": "dinner"
+
+    },
+    "Day-2": {
+        "day": "Monday, March 13, 2023",
+        "breakfast": "breakfast",
+        "lunch": "lunch",
+        "dinner": "dinner"
+    },
+    "Day-3": {
+        "day": "Tuesday, March 14, 2023",
+        "breakfast": "breakfast",
+        "lunch": "lunch",
+        "dinner": "dinner"
+    }
+}

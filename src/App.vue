@@ -2,12 +2,80 @@
 import { RouterLink, RouterView } from 'vue-router'
 </script>
 
+
+
 <template>
-  <header>
+  <header class="side">
     <div class="mb-3">
-      <b-button v-b-toggle.my-sidebar>Toggle Sidebar</b-button>
+      <div class="weather-bar">
+        <nav class="navbar navbar-light bg-light justify-content-between">
+          <div class="d-flex align-items-center">
+            <h3 class="navbar-brand d-inline-block align-top mr-2" href="#">Ithaca</h3>
+          </div>
+          <img src="../../images/day.svg" class="d-inline-block align-top" alt="">
+        </nav>
+
+      </div>
+
+      <div class="mobile-nav">
+        <nav class="navbar navbar-expand navbar-dark bg-dark fixed-bottom">
+        <ul class="navbar-nav w-100 justify-content-between">
+          <li class="nav-item active">
+            <b-nav-item RouterLink to="/" class="text-white">Schedule</b-nav-item>
+          </li>
+          <li class="nav-item">
+            <b-nav-item RouterLink to="/resources" class="text-white">Resources</b-nav-item>
+          </li>
+          <li class="nav-item">
+            <b-nav-item RouterLink to="/announcements" class="text-white">Announcements</b-nav-item>
+          </li>
+          <li class="nav-item">
+            <b-nav-item RouterLink to="/reimbursement" class="text-white">Reimbursement</b-nav-item>
+          </li>
+        </ul>
+      </nav>
+      </div>
+
+      <!-- <b-navbar toggleable="lg" type="dark" variant="secondary" class="text-white"> -->
+
+      <!-- <b-button v-b-toggle.my-sidebar>Toggle Sidebar</b-button> -->
+      <div class="desktop-nav">
+        <b-navbar toggleable="lg" type="dark" variant="secondary" class="text-white">
+        <!-- <b-navbar toggleable="lg" class="navbar navbar-expand navbar-dark bg-dark"> -->
+        <!-- <b-navbar-brand href="#">Menu</b-navbar-brand> -->
+        <b-navbar-brand v-b-toggle.nav-collapse class="text-white">Menu</b-navbar-brand>
+
+
+
+        <b-navbar-toggle target="nav-collapse"></b-navbar-toggle>
+
+        <b-collapse id="nav-collapse" is-nav>
+          <b-navbar-nav>
+            <!-- <b-nav-item RouterLink to="/">Schedule</b-nav-item>
+            <RouterLink to="/">Schedule</RouterLink> -->
+            <b-nav-item RouterLink to="/" class="text-white">Schedule</b-nav-item>
+
+            <b-nav-item RouterLink to="/resources" class="text-white">Resources</b-nav-item>
+
+            <b-nav-item RouterLink to="/announcements" class="text-white">Announcements</b-nav-item>
+
+            <b-nav-item RouterLink to="/reimbursement" class="text-white">Reimbursement</b-nav-item>
+
+          </b-navbar-nav>
+
+          <!-- Right aligned nav items -->
+          <b-navbar-nav class="ml-auto">
+            <b-nav-form>
+              <b-form-input size="sm" class="mr-sm-2" placeholder="Search"></b-form-input>
+              <b-button size="sm" class="my-2 my-sm-0" type="submit">Search</b-button>
+            </b-nav-form>
+          </b-navbar-nav>
+        </b-collapse>
+      </b-navbar>
+
+      </div>
     </div>
-    <b-sidebar id="my-sidebar" title="Sidebar" shadow>
+    <!-- <b-sidebar id="my-sidebar" title="Sidebar" shadow>
       <div class="px-3 py-2">
         Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis
         in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.
@@ -16,72 +84,66 @@ import { RouterLink, RouterView } from 'vue-router'
         <RouterLink to="/">Schedule</RouterLink>
         <RouterLink to="/resources">Resources</RouterLink>
         <RouterLink to="/announcements">Announcements</RouterLink>
-        <RouterLink to="/reimbursement">Reimbursement</RouterLink>
+        <RouterLink to="/reimbursement">Reimbursement</RouterLink> -->
   </header>
 
   <RouterView />
 </template>
 
-<!-- <style scoped>
-header {
-  line-height: 1.5;
-  max-height: 100vh;
+<style>
+
+.mobile-nav{
+  display: none;
 }
 
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
+.weather-bar{
+  display:none
 }
 
-nav {
-  width: 100%;
-  font-size: 12px;
-  text-align: center;
-  margin-top: 2rem;
-}
+@media (max-width: 767.98px) {
+    .desktop-nav {
+      display: none;
+    }
+    .mobile-nav {
+      display: block;
+    }
 
-nav a.router-link-exact-active {
-  color: var(--color-text);
-}
-
-nav a.router-link-exact-active:hover {
-  background-color: transparent;
-}
-
-nav a {
-  display: inline-block;
-  padding: 0 1rem;
-  border-left: 1px solid var(--color-border);
-}
-
-nav a:first-of-type {
-  border: 0;
-}
-
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
+    .weather-bar {
+      display: block;
+      /* margin: 0.5em; */
+    }
+  }
+/* @media (max-width: 767.98px) {
+  .desktop-nav {
+    display: none;
   }
 
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
-
-  nav {
-    text-align: left;
-    margin-left: -1rem;
-    font-size: 1rem;
-
-    padding: 1rem 0;
-    margin-top: 1rem;
+  .mobile-nav {
+    display: block;
   }
 }
-</style> -->
+
+@media (min-width: 768px) {
+  .desktop-nav {
+    display: block;
+  }
+
+  .mobile-nav {
+    display: none;
+  }
+} */
+/* .side {
+  display: flex;
+}
+
+.side .mb-3 {
+  flex: 0 0 auto;
+  width: 250px;
+}
+
+.side .navbar {
+  flex: 1 1 auto;
+  flex-direction: column;
+  height: 100vh;
+} */
+</style>

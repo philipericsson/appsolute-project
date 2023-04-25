@@ -1,5 +1,194 @@
+<script>
+import items from '@/components/items.json'
+import meals from '@/components/meals.json'
+import more from '@/components/more.json'
+
+export default {
+  data() {
+    return {
+      items: [],
+      meals:[],
+      more:[],
+    }
+  },
+  mounted() {
+    this.items = items
+    this.meals = meals
+    this.more = more
+  }
+}
+</script>
+
 <template>
+  <div>
+    <RouterLink  style="text-decoration: none; color: inherit;" to="/announcements" >
+      <b-row class="announce" align="center">
+        <b-col cols="2" class="logo">
+          <img src="../../images/logo.svg" alt="logo">
+         </b-col>
+        <b-col cols="10" offset="1">
+          <h3 class="welcome"> To all students admitted to the Cornell Information Science PhD Program,
+            <br>
+            <br>
+          On behalf of Cornell and the IS graduate student community, congratulations! Cornell is an excellent school, home to many enthusiastic researchers with diverse interests. We are excited to host you as you consider Cornell for your graduate studies. </h3>
+        </b-col>
+    </b-row>
+    </RouterLink>
+  </div>
   <main>
-    <!-- <TheWelcome /> -->
+    <div class="row">
+      <div class="col-6 col-lg-6 col-sm-12">
+        <b-card class="text-center" border-variant="secondary" header="ITINERARY"
+          header-border-variant="secondary" header-text-variant="dark" align="center">
+          <div>
+            <dl v-for="item in items" :key="item.day">
+              <h1 class="days">{{ item.day }}</h1>
+              <dt class="text">{{ item.event1 }}</dt>
+              <dt class="text">{{ item.event2 }}</dt>
+              <dt class="text">{{ item.event3 }}</dt>
+              <dt class="text">{{ item.event4 }}</dt>
+              <dt class="text">{{ item.event5 }}</dt>
+            </dl>
+          </div>
+        </b-card>
+      </div>
+      <div class="col-6 col-lg-6 col-sm-12">
+        <div class="column">
+          <div>
+            <b-card class="text-center" border-variant="secondary" header="MEALS"
+              header-border-variant="secondary" header-text-variant="dark" align="center"
+              id="meal-card">
+              <div>
+                <dl v-for="meal in meals" :key="meals.day">
+                  <h1 class="days">{{ meal.day }}</h1>
+                  <dt class="text">{{ meal.breakfast }}</dt>
+                  <dt class="text">{{ meal.lunch }}</dt>
+                  <dt class="text">{{ meal.dinner }}</dt>
+                </dl>
+              </div>
+            </b-card>
+          </div>
+
+          <div class="col-12">
+            <b-card class="text-center" border-variant="secondary" header="MORE"
+              header-border-variant="secondary" header-text-variant="dark" align="center"
+              id="more-card">
+              <div>
+                <dl v-for="info in more" :key="info.info1">
+                  <dt class="text"><a href="https://www.cornell.edu/visit/" style="color: inherit;">{{ info.info1 }}</a></dt>
+                  <dt class="text"><a href="https://gradschool.cornell.edu/admissions/admitted-students/living-in-ithaca/visiting-and-getting-around/" style="color: inherit;">{{ info.info2 }}</a></dt>
+                  <dt class="text"><a href="https://gradschool.cornell.edu/admissions/admitted-students/living-in-ithaca/" style="color: inherit;">{{ info.info3 }}</a></dt>
+                </dl>
+              </div>
+            </b-card>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
+
 </template>
+
+
+<!-- <script>
+export default {
+  data() {
+    return {
+      event_1: this.schedule[this.$route.params.schedule].event1,
+      event_2: this.schedule[this.$route.params.schedule].event2,
+      event_3: this.schedule[this.$route.params.schedule].event3,
+
+    }
+  }
+}
+</script> -->
+
+<style>
+.welcome {
+  font-size: 1.5em;
+  text-align: left;
+  /* padding: 1em; */
+}
+
+.logo {
+  max-width: 100%;
+  max-height: 100%;
+}
+.announce {
+  padding: 3em;
+  margin: 1em;
+  border: 3px solid #B31B1B;
+  color: #073949;
+  background-color: #b31b1b5f;
+  text-decoration: none;
+  border-radius: 5px;
+  /* width: 75%; */
+  justify-items: center;
+}
+
+.text-center {
+  padding: 0.5em;
+  font-weight: bold;
+}
+
+.days {
+  color: #073949;
+}
+
+.text{
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  background-color: #b31b1bc5;
+  margin: 0.75em;
+  /* text-align: left; */
+}
+
+.cards{
+  padding: 1em;
+  display: flex;
+  flex-direction: row;
+  /* flex-wrap: wrap; */
+}
+
+.row {
+  padding: 1em;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+#meal-card {
+  margin-bottom: 1em;
+}
+
+#more-card {
+  margin-top: 1em;
+}
+
+/* @media (max-width: 767.98px) {
+  #meal-card {
+  margin-top: 2em;
+  margin-bottom: 0em;
+    }
+
+  #more-card {
+  margin-top: 2em;
+  }
+
+} */
+
+/* #itinerary-card {
+  flex: 1;
+}
+
+#meal-card1 {
+  flex: 1;
+}
+
+#meal-card2 {
+  flex: 1;
+  margin-top: 20px;
+} */
+</style>
