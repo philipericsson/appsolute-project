@@ -31,7 +31,7 @@ export default {
 
 <template>
 <div>
-  <b-card no-body class="overflow-hidden" style="max-width: 540px;" >
+  <b-card id = "card" no-body class="overflow-hidden" style="max-width: 540px;" >
     <b-row no-gutters>
       <b-col cols="4">
         <b-card-img :src="item.img" alt="Image" class="rounded-0"></b-card-img>
@@ -55,8 +55,23 @@ export default {
 </template>
 
 <style>
-/* b-card-body.title {
-  font-size: small;
-} */
+
+@media (min-width: 576px) {
+  .card {
+    min-height:300px;
+  }
+}
+
+@media (min-width: 768px) {
+  .card {
+    min-height:350px;
+  }
+}
+
+@media (min-width: 992px) {
+  .card {
+    min-height:250px;
+  }
+}
 
 </style>
