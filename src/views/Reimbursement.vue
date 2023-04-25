@@ -3,20 +3,10 @@ export default{
     data() {
       return {
         percentage: 0,
-        upload: false,
       }
     },
-    method: {
+    methods: {
         uploaded(){
-            this.upload=true;
-            console.log("pass in");
-            loaded();
-        },
-        start(){
-            console.log("get it!");
-        }
-    },
-    created(){
                 var intval = setInterval(()=>{
                     if(this.percentage<100){
                         this.percentage+=.1;
@@ -24,7 +14,8 @@ export default{
                     else{
                         clearInterval(intval);
                     }
-                })
+            })
+        }
     }
 }
 </script>
@@ -34,7 +25,7 @@ export default{
         <img src="images/upload2.png" class="mb-3">
         <input class="mb-3" type="file" id="myfile" name="myfile">
         <div id="button">
-            <b-button variant="primary" @click="start" >Upload</b-button>
+            <b-button variant="primary" @click="uploaded" >Upload</b-button>
         </div>
         </b-card>
      <h5>Status</h5>
