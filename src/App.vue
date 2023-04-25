@@ -12,7 +12,8 @@ import { RouterLink, RouterView } from 'vue-router'
           <div class="d-flex align-items-center">
             <h3 class="navbar-brand d-inline-block align-top mr-2" href="#">Ithaca</h3>
           </div>
-          <img src="../../images/day.svg" class="d-inline-block align-top" alt="">
+          <!-- <img src="../../images/day.svg" class="d-inline-block align-top" alt=""> -->
+          <h4>🌤 Partly Cloudy</h4>
         </nav>
 
       </div>
