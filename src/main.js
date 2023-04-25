@@ -13,12 +13,12 @@ const app = createApp(App)
 app.use(router)
 app.use(BootstrapVueNext)
 
-import research from './fixtures/research.json'
-import people from './fixtures/people.json'
-import labs from './fixtures/labs.json'
-import items from './fixtures/items.json'
-import meals from './fixtures/meals.json'
-import more from './fixtures/more.json'
+import research from './research.json'
+import people from './people.json'
+import labs from './labs.json'
+import items from './items.json'
+import meals from './meals.json'
+import more from './more.json'
 
 app.config.globalProperties.research = research;
 app.config.globalProperties.people = people;
