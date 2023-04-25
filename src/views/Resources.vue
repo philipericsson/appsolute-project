@@ -20,7 +20,7 @@ import InfoCard from '@/components/InfoCard.vue'
         <b-row>
           <!-- {{ this.research[key].title}} -->
           <b-col id="card" class="col-sm-6 col-md-4 col-12" v-for="(research, key) in this.research">
-            <InfoCard :item="this.research[key]" />
+            <InfoCard :item="research" />
           </b-col>
         </b-row>
       </b-tab>
@@ -29,7 +29,7 @@ import InfoCard from '@/components/InfoCard.vue'
         <b-row>
           <!-- {{ this.research[key].title}} -->
           <b-col id="card" class="col-sm-6 col-md-4 col-12" v-for="(labs, key) in this.labs">
-            <InfoCard :item="this.labs[key]" />
+            <InfoCard :item="labs" />
           </b-col>
         </b-row>
       </b-tab>
@@ -38,7 +38,7 @@ import InfoCard from '@/components/InfoCard.vue'
         <b-row>
           <!-- {{ this.research[key].title}} -->
           <b-col id="card" class="col-sm-6 col-12" v-for="(people, key) in this.people">
-            <InfoCard :item="this.people[key]" />
+            <InfoCard :item="people" />
           </b-col>
         </b-row>
       </b-tab>

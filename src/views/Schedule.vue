@@ -1,21 +1,21 @@
 <script>
-import items from '@/components/items.json'
-import meals from '@/components/meals.json'
-import more from '@/components/more.json'
+// import items from '@/components/items.json'
+// import meals from '@/components/meals.json'
+// import more from '@/components/more.json'
 
 export default {
-  data() {
-    return {
-      items: [],
-      meals:[],
-      more:[],
-    }
-  },
-  mounted() {
-    this.items = items
-    this.meals = meals
-    this.more = more
-  }
+  // data() {
+  //   return {
+  //     items: [],
+  //     meals:[],
+  //     more:[],
+  //   }
+  // }
+  // mounted() {
+  //   this.items = items
+  //   this.meals = meals
+  //   this.more = more
+  // }
 }
 </script>
 
@@ -59,7 +59,7 @@ export default {
               header-border-variant="secondary" header-text-variant="dark" align="center"
               id="meal-card">
               <div>
-                <dl v-for="meal in meals" :key="meals.day">
+                <dl v-for="(meal, key) in this.meals">
                   <h1 class="days">{{ meal.day }}</h1>
                   <dt class="text">{{ meal.breakfast }}</dt>
                   <dt class="text">{{ meal.lunch }}</dt>
