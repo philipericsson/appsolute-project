@@ -19,6 +19,7 @@ import labs from './labs.json'
 import items from './items.json'
 import meals from './meals.json'
 import more from './more.json'
+import announcements from './announcements.json'
 
 app.config.globalProperties.research = research;
 app.config.globalProperties.people = people;
@@ -26,6 +27,7 @@ app.config.globalProperties.labs = labs;
 app.config.globalProperties.items = items;
 app.config.globalProperties.meals = meals;
 app.config.globalProperties.more = more;
+app.config.globalProperties.announcements = announcements;
 
 app.config.globalProperties.baseDir = import.meta.env.BASE_URL;
 
