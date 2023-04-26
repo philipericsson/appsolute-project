@@ -1,0 +1,20 @@
+{
+  "announ-1": {
+    "title": "Coffee Chat Opportunity Today!",
+    "content": "Are you interested in the fields of Computational Social Sciences, Critical Data Studies, Human-Computer Interaction, Interface Design or Ubiquitous Computing? Professor and students from these fields want to chat later this afternoon! Join them on the first floor of Gates Hall by Gimme! Coffee. The event is informal and starts around 4pm.",
+    "date": "Feb 28, 2023",
+    "visible": true
+  },
+  "announ-2": {
+    "title": "Augmented Reality Research Session Follow-Up",
+    "content": "The entire team from the AR Research Lab want to thank all of you for the attention and questions at this morning's intro session. It seemed like quite a few were interested in getting in touch with the lab. If you would like to schedule a follow-up with the head of the lab, or any students that are currently working in the lab to learn more, follow this link (https://xr.cornell.edu/) to get in touch with the right person.",
+    "date": "Feb 27, 2023",
+    "visible": false
+  },
+  "announ-3": {
+    "title": "Welcome to Visit Day!",
+    "content": "Information Science offers options for study among a variety of fields, so that our students can create unique connections between disciplines and come up with an individualized course of study during their time in the program. For more information throughout the visit period, please feel free to contact us by phone, 607-255-3615 or 607-255-0772, email (ISadvising@cornell.edu), or visit the program offices located in 521 and 521A Rhodes Hall.",
+    "date": "Feb 26, 2023",
+    "visible": false
+  }
+}
