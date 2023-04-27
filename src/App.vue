@@ -22,16 +22,16 @@ import { RouterLink, RouterView } from 'vue-router'
         <nav class="navbar navbar-expand navbar-dark bg-dark fixed-bottom">
         <ul class="navbar-nav w-100 justify-content-between">
           <li class="nav-item active">
-            <b-nav-item RouterLink to="/" class="text-white text-center">🗓Schedule</b-nav-item>
+            <b-nav-item RouterLink to="/" class="text-white text-center"> 🗓  Schedule</b-nav-item>
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/resources" class="text-white text-center">👤Resources</b-nav-item>
+            <b-nav-item RouterLink to="/resources" class="text-white text-center"> 👤  Resources</b-nav-item>
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/announcements" class="text-white text-center">📣Announcements</b-nav-item>
+            <b-nav-item RouterLink to="/announcements" class="text-white text-center"> 📣  Announcements</b-nav-item>
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/reimbursement" class="text-white text-center">💵Reimbursement</b-nav-item>
+            <b-nav-item RouterLink to="/reimbursement" class="text-white text-center"> 💵  Reimbursement</b-nav-item>
           </li>
         </ul>
       </nav>

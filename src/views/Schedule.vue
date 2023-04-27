@@ -167,17 +167,19 @@ export default {
   margin-top: 1em;
 }
 
-/* @media (max-width: 767.98px) {
+@media (max-width: 767.98px) {
   #meal-card {
   margin-top: 2em;
-  margin-bottom: 0em;
+  /* margin-bottom: 0em; */
     }
 
   #more-card {
-  margin-top: 2em;
+  margin-top: 1em;
+  margin-bottom: 5em;
+  /* padding-bottom: 1.5em; */
   }
 
-} */
+}
 
 /* #itinerary-card {
   flex: 1;
