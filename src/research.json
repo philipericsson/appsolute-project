@@ -34,6 +34,12 @@
         "description":"Critical questions concerning law, policy and privacy are more relevant and timely as ever, as technology becomes more common, ubiquitous and potentially intrusive.",
         "img": "https://infosci.cornell.edu/sites/default/files/styles/icon-100x100/public/Ethics%20Law%20and%20Policy%20Banner.jpg?itok=SurZP84h",
         "link": "https://infosci.cornell.edu/research/ethics-law-and-policy"
-    }
+    },
+      "human-computer-interaction": {
+        "title": "Human-Computer Interaction",
+        "description":"The HCI research area brings together a diverse core of Cornell designers, builders and investigators who help further our understanding of interactive technologies and their uses.",
+        "img": "https://infosci.cornell.edu/sites/default/files/styles/icon-100x100/public/HCI%20banner.jpg?itok=PAt0btJx",
+        "link": "https://infosci.cornell.edu/research/human-computer-interaction"
+  }
 
 }
