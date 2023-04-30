@@ -6,7 +6,7 @@ import { fileURLToPath, URL } from 'node:url'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: process.env.NODE_ENV === 'production' ? '/info4340-2023sp/appsolute/' : './',
+  base: process.env.NODE_ENV === 'production' ? '/info4340-2023sp/appsolute-project/' : './',
   plugins: [
     vue(),
     VitePWA({
