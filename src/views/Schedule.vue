@@ -24,7 +24,7 @@ export default {
     <RouterLink  style="text-decoration: none; color: inherit;" to="/announcements" >
       <b-row class="announce" align="center">
         <b-col cols="2" class="logo">
-          <img src="../../images/logo.svg" alt="logo">
+          <img src="/logo.svg" alt="logo">
          </b-col>
         <b-col cols="10" offset="1">
           <h3 class="welcome"> To all students admitted to the Cornell Information Science PhD Program,

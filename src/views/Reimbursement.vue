@@ -22,7 +22,7 @@ export default{
 <template>
     <div class="reimbursement">
      <b-card title="Upload Your Files Here" subtitle="Get your reimbursement by uploading receipts and reimbursement from" class="text-center" border-variant="danger">
-        <img src="images/upload2.png" class="mb-3">
+        <img src="https://letcode.in/assets/mainicons/download.svg" class="mb-3">
         <input class="mb-3" type="file" id="myfile" name="myfile">
         <div id="button">
             <b-button variant="primary" @click="uploaded" >Upload</b-button>
