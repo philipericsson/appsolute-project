@@ -19,8 +19,8 @@ import InfoCard from '@/components/InfoCard.vue'
         <!-- <b-card-text>Tab contents 1</b-card-text> -->
         <b-row>
           <!-- {{ this.research[key].title}} -->
-          <b-col id="card" class="col-sm-6 col-md-4 col-12" v-for="(research, key) in this.research">
-            <InfoCard :item="research" />
+          <b-col id="card" class="col-sm-6 col-md-4 col-12" v-for="res in research">
+            <InfoCard :item="res" />
           </b-col>
         </b-row>
       </b-tab>
@@ -28,8 +28,8 @@ import InfoCard from '@/components/InfoCard.vue'
         <!-- <b-card-text>Tab contents 2</b-card-text> -->
         <b-row>
           <!-- {{ this.research[key].title}} -->
-          <b-col id="card" class="col-sm-6 col-md-4 col-12" v-for="(labs, key) in this.labs">
-            <InfoCard :item="labs" />
+          <b-col id="card" class="col-sm-6 col-md-4 col-12" v-for="lab in labs">
+            <InfoCard :item="lab" />
           </b-col>
         </b-row>
       </b-tab>
@@ -37,8 +37,8 @@ import InfoCard from '@/components/InfoCard.vue'
         <!-- <b-card-text>Tab contents 2</b-card-text> -->
         <b-row>
           <!-- {{ this.research[key].title}} -->
-          <b-col id="card" class="col-sm-6 col-12" v-for="(people, key) in this.people">
-            <InfoCard :item="people" />
+          <b-col id="card" class="col-sm-6 col-12" v-for="ppl in people">
+            <InfoCard :item="ppl" />
           </b-col>
         </b-row>
       </b-tab>
