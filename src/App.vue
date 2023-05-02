@@ -23,25 +23,25 @@ import { RouterLink, RouterView } from 'vue-router'
         <ul class="navbar-nav w-100 justify-content-between">
           <li class="nav-item active">
             <b-nav-item RouterLink to="/" class="text-white text-center" style="margin-left:10px">
-              <img src="src/assets/schedule.png" style="width:40px;height:40px;" alt="">
+              <img src="/src/assets/schedule.png" style="width:40px;height:40px;" alt="">
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/" class="text-white text-center"> 🗓  Schedule</b-nav-item> -->
           </li>
           <li class="nav-item">
             <b-nav-item RouterLink to="/resources" class="text-white text-center">
-              <img src="src/assets/resources.png" style="width:40px;height:40px;" alt="">
+              <img src="/src/assets/resources.png" style="width:40px;height:40px;" alt="">
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/resources" class="text-white text-center"> 👤  Resources</b-nav-item> -->
           </li>
           <li class="nav-item">
             <b-nav-item RouterLink to="/announcements" class="text-white text-center">
-              <img src="src/assets/announcement.png" style="width:40px;height:40px;" alt="">
+              <img src="/src/assets/announcement.png" style="width:40px;height:40px;" alt="">
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/announcements" class="text-white text-center"> 📣  Announcements</b-nav-item> -->
           </li>
           <li class="nav-item">
             <b-nav-item RouterLink to="/reimbursement" class="text-white text-center" style="margin-right:10px">
-              <img src="src/assets/reimbursement.png" style="width:40px;height:40px;" alt="">
+              <img src="/src/assets/reimbursement.png" style="width:40px;height:40px;" alt="">
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/reimbursement" class="text-white text-center"> 💵  Reimbursement</b-nav-item> -->
           </li>
