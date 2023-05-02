@@ -31,7 +31,7 @@ export default {
 
 <template>
 <div>
-  <b-card id = "card" no-body class="overflow-hidden" style="max-width: 540px;" >
+  <b-card id = "infocard" no-body class="overflow-hidden" style="max-width: 540px;" >
     <b-row no-gutters>
       <b-col cols="4">
         <b-card-img :src="item.img" alt="Image" class="rounded-0"></b-card-img>
@@ -57,19 +57,19 @@ export default {
 <style>
 
 @media (min-width: 576px) {
-  .card {
+  #infocard {
     min-height:300px;
   }
 }
 
 @media (min-width: 768px) {
-  .card {
+  #infocard {
     min-height:350px;
   }
 }
 
 @media (min-width: 992px) {
-  .card {
+  #infocard {
     min-height:250px;
   }
 }

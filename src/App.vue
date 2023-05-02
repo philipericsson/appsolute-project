@@ -10,10 +10,10 @@ import { RouterLink, RouterView } from 'vue-router'
       <div class="weather-bar">
         <nav class="navbar navbar-light bg-light justify-content-between">
           <div class="d-flex align-items-center">
-            <h3 class="navbar-brand d-inline-block align-top mr-2" href="#">Ithaca</h3>
+            <h3 class="navbar-brand d-inline-block align-top mr-2" href="#" style="margin-left:10px">Ithaca, NY</h3>
           </div>
           <!-- <img src="../../images/day.svg" class="d-inline-block align-top" alt=""> -->
-          <h4>🌤 Partly Cloudy</h4>
+          <h4 style="margin-right:10px">🌤 Partly Cloudy</h4>
         </nav>
 
       </div>
@@ -22,16 +22,28 @@ import { RouterLink, RouterView } from 'vue-router'
         <nav class="navbar navbar-expand navbar-dark bg-dark fixed-bottom">
         <ul class="navbar-nav w-100 justify-content-between">
           <li class="nav-item active">
-            <b-nav-item RouterLink to="/" class="text-white text-center"> 🗓  Schedule</b-nav-item>
+            <b-nav-item RouterLink to="/" class="text-white text-center" style="margin-left:10px">
+              <img src="src/assets/schedule.png" style="width:40px;height:40px;" alt="">
+            </b-nav-item>
+            <!-- <b-nav-item RouterLink to="/" class="text-white text-center"> 🗓  Schedule</b-nav-item> -->
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/resources" class="text-white text-center"> 👤  Resources</b-nav-item>
+            <b-nav-item RouterLink to="/resources" class="text-white text-center">
+              <img src="src/assets/resources.png" style="width:40px;height:40px;" alt="">
+            </b-nav-item>
+            <!-- <b-nav-item RouterLink to="/resources" class="text-white text-center"> 👤  Resources</b-nav-item> -->
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/announcements" class="text-white text-center"> 📣  Announcements</b-nav-item>
+            <b-nav-item RouterLink to="/announcements" class="text-white text-center">
+              <img src="src/assets/announcement.png" style="width:40px;height:40px;" alt="">
+            </b-nav-item>
+            <!-- <b-nav-item RouterLink to="/announcements" class="text-white text-center"> 📣  Announcements</b-nav-item> -->
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/reimbursement" class="text-white text-center"> 💵  Reimbursement</b-nav-item>
+            <b-nav-item RouterLink to="/reimbursement" class="text-white text-center" style="margin-right:10px">
+              <img src="src/assets/reimbursement.png" style="width:40px;height:40px;" alt="">
+            </b-nav-item>
+            <!-- <b-nav-item RouterLink to="/reimbursement" class="text-white text-center"> 💵  Reimbursement</b-nav-item> -->
           </li>
         </ul>
       </nav>

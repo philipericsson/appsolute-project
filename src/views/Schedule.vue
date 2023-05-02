@@ -37,22 +37,22 @@ export default {
   </div>
   <main>
     <div class="row">
-      <div class="col-6 col-lg-6 col-sm-12">
+      <div class="col-sm-6 col-12">
         <b-card class="text-center" border-variant="secondary" header="ITINERARY"
           header-border-variant="secondary" header-text-variant="dark" align="center">
           <div>
             <dl v-for="item in items" :key="item.day">
-              <h1 class="days">{{ item.day }}</h1>
-              <dt class="text">{{ item.event1 }}</dt>
-              <dt class="text">{{ item.event2 }}</dt>
-              <dt class="text">{{ item.event3 }}</dt>
-              <dt class="text">{{ item.event4 }}</dt>
-              <dt class="text">{{ item.event5 }}</dt>
+              <h1 v-if= "item.day" class="days">{{ item.day }}</h1>
+              <dt v-if= "item.event1" class="text">{{ item.event1 }}</dt>
+              <dt v-if= "item.event2" class="text">{{ item.event2 }}</dt>
+              <dt v-if= "item.event3" class="text">{{ item.event3 }}</dt>
+              <dt v-if= "item.event4" class="text">{{ item.event4 }}</dt>
+              <dt v-if= "item.event5" class="text">{{ item.event5 }}</dt>
             </dl>
           </div>
         </b-card>
       </div>
-      <div class="col-6 col-lg-6 col-sm-12">
+      <div class="col-sm-6 col-12">
         <div class="column">
           <div>
             <b-card class="text-center" border-variant="secondary" header="MEALS"
@@ -60,10 +60,10 @@ export default {
               id="meal-card">
               <div>
                 <dl v-for="(meal, key) in this.meals">
-                  <h1 class="days">{{ meal.day }}</h1>
-                  <dt class="text">{{ meal.breakfast }}</dt>
-                  <dt class="text">{{ meal.lunch }}</dt>
-                  <dt class="text">{{ meal.dinner }}</dt>
+                  <h1 v-if= "meal.day" class="days">{{ meal.day }}</h1>
+                  <dt v-if= "meal.breakfast" class="text">{{ meal.breakfast }}</dt>
+                  <dt v-if= "meal.lunch" class="text">{{ meal.lunch }}</dt>
+                  <dt v-if= "meal.dinner" class="text">{{ meal.dinner }}</dt>
                 </dl>
               </div>
             </b-card>
@@ -136,10 +136,14 @@ export default {
 }
 
 .text{
-  font-weight: bold;
+  font-weight: normal;
   color: rgb(255, 255, 255);
   background-color: #b31b1bc5;
+  border-radius: 25px;
+  /* border-color: #B31B1B;
+  border-style: solid; */
   margin: 0.75em;
+  padding: 2em 1em 2em 1em;
   /* text-align: left; */
 }
 
@@ -177,6 +181,10 @@ export default {
   margin-top: 1em;
   margin-bottom: 5em;
   /* padding-bottom: 1.5em; */
+  }
+
+  .welcome{
+    font-size:16px;
   }
 
 }

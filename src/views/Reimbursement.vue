@@ -22,7 +22,7 @@ export default{
 <template>
     <div class="reimbursement">
      <b-card title="Upload Your Files Here" subtitle="Get your reimbursement by uploading receipts and reimbursement from" class="text-center" border-variant="danger">
-        <img src="https://letcode.in/assets/mainicons/download.svg" class="mb-3">
+        <img src="src/assets/upload.png" class="mb-3">
         <input class="mb-3" type="file" id="myfile" name="myfile">
         <div id="button">
             <b-button variant="primary" @click="uploaded" >Upload</b-button>
@@ -36,6 +36,10 @@ export default{
 </template>
 
 <style>
+.reimbursement{
+    margin: 0 20px 0 20px;
+}
+
 img{
     display: block;
     margin-left: auto;
