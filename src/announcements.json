@@ -6,7 +6,7 @@
     "visible": true
   },
   "announ-2": {
-    "title": "Human-Computer Interaction Session Follow-Up",
+    "title": "HCI Session Follow-Up",
     "content": "The entire team from the HCI Research Lab want to thank all of you for the attention and questions at this morning's intro session. It seemed like quite a few were interested in getting in touch with the lab. If you would like to schedule a follow-up with the head of the lab, or any students that are currently working in the lab to learn more, follow the link (https://infosci.cornell.edu/research/human-computer-interaction) and look for contact details for Susan Fussell.",
     "date": "Feb 28",
     "visible": false
@@ -24,7 +24,7 @@
     "visible": false
   },
   "announ-5": {
-    "title": "Introduction to Machine Learning Workshop",
+    "title": "Intro to ML Workshop",
     "content": "Are you interested in machine learning? Do you want to learn more about how to apply it to real-world problems? Join us for an introductory workshop on machine learning! This is a great opportunity to learn from Info Sci PhD students and get hands-on experience with some of the latest tools and techniques. The workshop is happening in between sessions from 2pm-5pm in Gates Hall. Stop by!",
     "date": "Feb 25",
     "visible": false
