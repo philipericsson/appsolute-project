@@ -40,13 +40,13 @@ export default{
     margin: 0 20px 0 20px;
 }
 
-img{
+.reimbursement img{
     display: block;
     margin-left: auto;
     margin-right: auto;
     width: 20%;
 }
-input{
+.reimbursement input{
     margin-left: 20%;
 }
 </style>
