@@ -38,8 +38,8 @@ export default {
     </RouterLink>
   </div>
 
-  <b-row class="justify-content-center">
-    <b-col class="col-md-4 col-12" v-for="(item, route) in items">
+  <b-row class="justify-content-evenly" style="margin-bottom: 5rem;">
+    <b-col class="col-md-5 col-10" v-for="(item, route) in items">
         <b-card
         id="daily"
         :title="item.day"
@@ -53,6 +53,8 @@ export default {
 
         <b-button :to="`/schedule/${route}`" variant="primary">See Detail</b-button>
       </b-card>
+    </b-col>
+    <b-col class="col-md-5 col-10">
     </b-col>
   </b-row>
 
@@ -131,6 +133,10 @@ export default {
 <style>
 #daily{
   margin-bottom: 3em;
+}
+
+#daily title{
+  color: #073949;
 }
 
 

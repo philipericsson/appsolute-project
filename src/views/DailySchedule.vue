@@ -5,7 +5,7 @@
             <b-button to="/" variant="warning">Back</b-button>
         </b-col>
     </b-row>
-      <b-row>
+      <b-row style="margin-bottom: 5rem;">
         <b-col class="col-md-8 offset-md-2 col-12 text-center">
             <div>
             <dl>

@@ -4,7 +4,7 @@
 <!-- <script src="https://kit.fontawesome.com/75436a9dca.js" crossorigin="anonymous"></script> -->
 
 <template>
-  <b-container fluid>
+  <b-container fluid style="margin-bottom: 5rem;">
     <div class="accordion" role="tablist">
       <b-card no-body class="mb-1" v-for="(announ, key) in announcements" :key="key">
         <b-card-header id ="headline" header-tag="header" class="p-1 d-flex justify-content-between" role="tab">

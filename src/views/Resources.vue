@@ -13,7 +13,7 @@ import InfoCard from '@/components/InfoCard.vue'
   </b-col>
 </b-row>
 
-<b-card no-body>
+<b-card no-body style="margin-bottom: 5rem;">
     <b-tabs card>
       <b-tab title="Research" active>
         <!-- <b-card-text>Tab contents 1</b-card-text> -->
