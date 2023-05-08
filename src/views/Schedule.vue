@@ -139,6 +139,11 @@ export default {
   color: #073949;
 }
 
+#daily img{
+  aspect-ratio: 3/1.8;
+  object-fit: cover;
+}
+
 
 
 .welcome {
