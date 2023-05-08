@@ -9,7 +9,7 @@ import InfoCard from '@/components/InfoCard.vue'
     <input class="form-control form-control-lg form-control-borderless" type="search" placeholder="Search topics or keywords">
   </b-col>
   <b-col class="col-md-2 col-4">
-    <button class="btn btn-lg w-100" type="submit" style="background-color:#B31B1B; color: white;">Search</button>
+    <button class="btn btn-lg w-100" type="submit" style="background-color:#006699; color: white;">Search</button>
   </b-col>
 </b-row>
 

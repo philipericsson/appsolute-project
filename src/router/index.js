@@ -23,6 +23,11 @@ const router = createRouter({
       path: '/reimbursement',
       name: 'reimbursement',
       component: () => import('../views/Reimbursement.vue')
+    },
+    {
+    path: '/schedule/:date_key',
+      name: 'daily schedule',
+      component: () => import('../views/DailySchedule.vue')
     }
   ]
 })

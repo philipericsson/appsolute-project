@@ -20,7 +20,9 @@ export default {
 </script>
 
 <template>
-  <div>
+
+
+<div>
     <RouterLink  style="text-decoration: none; color: inherit;" to="/announcements" >
       <b-row class="announce" align="center">
         <b-col cols="2" class="logo">
@@ -35,7 +37,30 @@ export default {
     </b-row>
     </RouterLink>
   </div>
-  <main>
+
+  <b-row class="justify-content-center">
+    <b-col class="col-md-4 col-12" v-for="(item, route) in items">
+        <b-card
+        id="daily"
+        :title="item.day"
+        :img-src="item.img"
+        img-alt="Image"
+        img-top
+        >
+        <b-card-text>
+          {{ item.description }}
+        </b-card-text>
+
+        <b-button :to="`/schedule/${route}`" variant="primary">See Detail</b-button>
+      </b-card>
+    </b-col>
+  </b-row>
+
+
+
+
+
+  <!-- <main>
     <div class="row">
       <div class="col-sm-6 col-12">
         <b-card class="text-center" border-variant="secondary" header="ITINERARY"
@@ -85,7 +110,7 @@ export default {
         </div>
       </div>
     </div>
-  </main>
+  </main> -->
 
 </template>
 
@@ -104,6 +129,12 @@ export default {
 </script> -->
 
 <style>
+#daily{
+  margin-bottom: 3em;
+}
+
+
+
 .welcome {
   font-size: 1.5em;
   text-align: left;
@@ -115,8 +146,8 @@ export default {
   max-height: 100%;
 }
 .announce {
-  padding: 3em;
-  margin: 1em;
+  padding: 1em;
+  margin: 2em;
   border: 3px solid #B31B1B;
   color: #073949;
   background-color: #b31b1b5f;
@@ -146,15 +177,15 @@ export default {
   padding: 2em 1em 2em 1em;
   /* text-align: left; */
 }
-
+ /*
 .cards{
   padding: 1em;
   display: flex;
   flex-direction: row;
-  /* flex-wrap: wrap; */
+  flex-wrap: wrap;
 }
-
-.row {
+*/
+.announce .row {
   padding: 1em;
 }
 

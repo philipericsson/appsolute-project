@@ -58,7 +58,7 @@ import { RouterLink, RouterView } from 'vue-router'
 
       <!-- <b-button v-b-toggle.my-sidebar>Toggle Sidebar</b-button> -->
       <div class="desktop-nav">
-        <b-navbar toggleable="lg" type="dark" variant="secondary" class="text-white">
+        <b-navbar toggleable="lg" type="light" class="text-white" style="background-color:#B31B1B;">
         <!-- <b-navbar toggleable="lg" class="navbar navbar-expand navbar-dark bg-dark"> -->
         <!-- <b-navbar-brand href="#">Menu</b-navbar-brand> -->
         <b-navbar-brand v-b-toggle.nav-collapse class="text-white">Menu</b-navbar-brand>
@@ -67,17 +67,17 @@ import { RouterLink, RouterView } from 'vue-router'
 
         <b-navbar-toggle target="nav-collapse"></b-navbar-toggle>
 
-        <b-collapse id="nav-collapse" is-nav class="justify-content-between">
+        <b-collapse id="nav-collapse" is-nav class="justify-content-between navbar-dark">
           <b-navbar-nav>
             <!-- <b-nav-item RouterLink to="/">Schedule</b-nav-item>
             <RouterLink to="/">Schedule</RouterLink> -->
-            <b-nav-item RouterLink to="/" class="text-white">Schedule</b-nav-item>
+            <b-nav-item RouterLink to="/" class="navbar-dark">Schedule</b-nav-item>
 
-            <b-nav-item RouterLink to="/resources" class="text-white">Resources</b-nav-item>
+            <b-nav-item RouterLink to="/resources" class="navbar-dark">Resources</b-nav-item>
 
-            <b-nav-item RouterLink to="/announcements" class="text-white">Announcements</b-nav-item>
+            <b-nav-item RouterLink to="/announcements" class="navbar-dark">Announcements</b-nav-item>
 
-            <b-nav-item RouterLink to="/reimbursement" class="text-white">Reimbursement</b-nav-item>
+            <b-nav-item RouterLink to="/reimbursement" class="navbar-dark">Reimbursement</b-nav-item>
 
           </b-navbar-nav>
 
