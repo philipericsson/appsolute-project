@@ -57,7 +57,7 @@ import { RouterLink, RouterView } from 'vue-router'
       <!-- <b-navbar toggleable="lg" type="dark" variant="secondary" class="text-white"> -->
 
       <!-- <b-button v-b-toggle.my-sidebar>Toggle Sidebar</b-button> -->
-      <div class="desktop-nav">
+      <div class="desktop-nav fixed-top">
         <b-navbar toggleable="lg" type="light" class="text-white" style="background-color:#B31B1B;">
         <!-- <b-navbar toggleable="lg" class="navbar navbar-expand navbar-dark bg-dark"> -->
         <!-- <b-navbar-brand href="#">Menu</b-navbar-brand> -->
