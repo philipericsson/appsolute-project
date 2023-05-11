@@ -29,24 +29,28 @@ import { RouterLink, RouterView } from 'vue-router'
           <li class="nav-item active">
             <b-nav-item RouterLink to="/" class="text-white text-center" style="margin-left:10px">
               <img src="/src/assets/schedule.png" style="width:40px;height:40px;" alt="">
+              <h5>Itinerary</h5>
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/" class="text-white text-center"> 🗓  Schedule</b-nav-item> -->
           </li>
           <li class="nav-item">
             <b-nav-item RouterLink to="/resources" class="text-white text-center">
               <img src="/src/assets/resources.png" style="width:40px;height:40px;" alt="">
+              <h5>Resources</h5>
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/resources" class="text-white text-center"> 👤  Resources</b-nav-item> -->
           </li>
           <li class="nav-item">
             <b-nav-item RouterLink to="/announcements" class="text-white text-center">
               <img src="/src/assets/announcement.png" style="width:40px;height:40px;" alt="">
+              <h5>Announcement</h5>
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/announcements" class="text-white text-center"> 📣  Announcements</b-nav-item> -->
           </li>
           <li class="nav-item">
             <b-nav-item RouterLink to="/reimbursement" class="text-white text-center" style="margin-right:10px">
               <img src="/src/assets/reimbursement.png" style="width:40px;height:40px;" alt="">
+              <h5>Reimbursement</h5>
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/reimbursement" class="text-white text-center"> 💵  Reimbursement</b-nav-item> -->
           </li>
@@ -102,6 +106,11 @@ import { RouterLink, RouterView } from 'vue-router'
 </template>
 
 <style>
+.nav-item h5{
+  /* margin-top: 0.5rem; */
+  font-size: 0.6rem;
+}
+
 .mobile-nav{
   display: none;
 }
