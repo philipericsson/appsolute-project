@@ -27,28 +27,28 @@ import { RouterLink, RouterView } from 'vue-router'
         <nav class="navbar navbar-expand navbar-dark bg-dark fixed-bottom">
         <ul class="navbar-nav w-100 justify-content-between">
           <li class="nav-item active">
-            <b-nav-item RouterLink to="/" class="text-white text-center" style="margin-left:10px">
+            <b-nav-item RouterLink to="/" class="text-white text-center w-100">
               <img src="/src/assets/schedule.png" style="width:40px;height:40px;" alt="">
               <h5>Itinerary</h5>
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/" class="text-white text-center"> 🗓  Schedule</b-nav-item> -->
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/resources" class="text-white text-center">
+            <b-nav-item RouterLink to="/resources" class="text-white text-center w-100">
               <img src="/src/assets/resources.png" style="width:40px;height:40px;" alt="">
               <h5>Resources</h5>
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/resources" class="text-white text-center"> 👤  Resources</b-nav-item> -->
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/announcements" class="text-white text-center">
+            <b-nav-item RouterLink to="/announcements" class="text-white text-center w-100">
               <img src="/src/assets/announcement.png" style="width:40px;height:40px;" alt="">
               <h5>Announcement</h5>
             </b-nav-item>
             <!-- <b-nav-item RouterLink to="/announcements" class="text-white text-center"> 📣  Announcements</b-nav-item> -->
           </li>
           <li class="nav-item">
-            <b-nav-item RouterLink to="/reimbursement" class="text-white text-center" style="margin-right:10px">
+            <b-nav-item RouterLink to="/reimbursement" class="text-white text-center w-100">
               <img src="/src/assets/reimbursement.png" style="width:40px;height:40px;" alt="">
               <h5>Reimbursement</h5>
             </b-nav-item>
@@ -109,6 +109,11 @@ import { RouterLink, RouterView } from 'vue-router'
 .nav-item h5{
   /* margin-top: 0.5rem; */
   font-size: 0.6rem;
+}
+
+.mobile-nav .nav-item{
+  width: 25%; /* Four links of equal widths */
+  text-align: center;
 }
 
 .mobile-nav{
