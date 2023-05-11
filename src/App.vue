@@ -109,11 +109,13 @@ import { RouterLink, RouterView } from 'vue-router'
 .nav-item h5{
   /* margin-top: 0.5rem; */
   font-size: 0.6rem;
+  /* text-align: center; */
 }
 
 .mobile-nav .nav-item{
   width: 25%; /* Four links of equal widths */
-  text-align: center;
+  display: flex;
+  justify-content: center;
 }
 
 .mobile-nav{
