@@ -38,7 +38,7 @@ export default {
     </RouterLink>
   </div>
 
-  <b-row class="justify-content-evenly" style="margin-bottom: 5rem;">
+  <b-row class="justify-content-evenly" style="margin-bottom: 10rem;">
     <b-col class="col-md-5 col-10" v-for="(item, route) in items">
         <b-card
         id="daily"
